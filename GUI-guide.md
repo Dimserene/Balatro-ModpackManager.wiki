@@ -1,5 +1,3 @@
-## Features
-
 ![Alt text](https://github.com/Dimserene/Balatro-ModpackManager/blob/main/images/main.png)
 
 ## Features
