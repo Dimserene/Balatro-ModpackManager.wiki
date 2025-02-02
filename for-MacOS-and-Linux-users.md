@@ -1,4 +1,4 @@
-1. Download latest script [here](https://github.com/Dimserene/ModpackManager/releases/latest/download/ModpackManager.py)
+1. Download latest launcher script [here](https://github.com/Dimserene/ModpackManager/releases/latest/download/ModpackManager.py)
 
 2. Install python on your device: https://www.python.org/downloads/
 
@@ -8,8 +8,6 @@
 
 5. start the virtural environment: `source myenv/bin/activate`
 
-6. install all dependancies: `pip install PyQt6 GitPython requests pandas packaging`
+6. run the manager script: `python 'ModpackManager.py'`
 
-7. run the manager script: `python 'ModpackManager.py'`
-
-from now on, just do step 3, 5 and 7
+from now on, just do step 3 and 5
