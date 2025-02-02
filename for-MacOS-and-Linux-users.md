@@ -10,4 +10,4 @@
 
 6. run the manager script: `python 'ModpackManager.py'`
 
-from now on, just do step 3 and 5
+from now on, just do step 5 and 6
