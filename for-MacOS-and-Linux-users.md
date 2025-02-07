@@ -8,6 +8,8 @@
 
 5. start the virtural environment: `source myenv/bin/activate`
 
-6. run the manager script: `python 'ModpackManager.py'`
+6. First time use setup: `pip install requests`
 
-from now on, just do step 5 and 6
+7. run the manager script: `python 'ModpackManager.py'`
+
+from now on, simply do step 5 and 7
