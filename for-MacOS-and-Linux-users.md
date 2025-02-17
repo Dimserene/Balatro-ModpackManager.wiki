@@ -1,6 +1,6 @@
 1. Download latest launcher script [here](https://github.com/Dimserene/ModpackManager/releases/latest/download/ModpackManager.py)
 
-2. Install python on your device: https://www.python.org/downloads/
+2. Install [python](https://www.python.org/downloads/) and [git](https://git-scm.com/downloads) on your device
 
 3. open terminal in the same directory as manager
 
